@@ -1,0 +1,168 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      text-decoration: none;
+  }
+
+  .nav {
+      background-color: rgb(225, 116, 244);
+      text-align: center;
+  }
+
+  .nav li {
+      background-color: blueviolet;
+      display: inline;
+      margin-right: 50px;
+  }
+
+  .nav a {
+      background-color: rgb(84, 209, 207);
+      display: inline-block;
+      padding: 12px 24px;
+      display: inline-block;
+      text-decoration: none;
+      border-radius: 12px;
+  }
+
+  .nav a:hover {
+      background-color: rgb(175, 217, 79);
+  }
+
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+  * {
+      margin: 0;
+      padding: 0;
+  }
+
+  body {
+      background-color: rgb(245, 245, 245);
+  }
+
+  #principal {
+      background-color: rgb(255, 200, 140);
+  }
+
+  h1 {
+      background-color: rgb(255, 140, 100);
+      font-family: "Roboto", sans-serif;
+      color: white;
+  }
+
+  h2 {
+      color: rgb(50, 50, 50);
+  }
+
+  #portada {
+      background-color: rgb(95, 176, 192);
+      width: 400px;
+  }
+
+  #separador {
+      width: 500px;
+  }
+
+  #favoritas {
+      background-color: rgb(95, 176, 192);
+  }
+
+  #verano {
+      background-color: rgb(255, 200, 140);
+  }
+
+  #invierno {
+      text-align: left;
+  }
+
+  #tabla {
+      table {
+          width: 80%;
+          margin: auto;
+          border-collapse: collapse;
+          background-color: rgb(255, 230, 200);
+      }
+
+      th {
+          background-color: rgb(255, 140, 100);
+          color: white;
+          padding: 10px;
+      }
+
+      td {
+          padding: 15px;
+          background-color: rgb(255, 245, 235);
+      }
+
+      td img {
+          display: block;
+          margin: auto;
+      }
+  }
+
+  #juego0 {
+      body {
+          background-color: rgb(245, 245, 245);
+          text-align: center;
+      }
+
+      h1 {
+          background-color: rgb(255, 140, 100);
+          color: white;
+          padding: 15px;
+      }
+
+      h2 {
+          color: rgb(50, 50, 50);
+          margin-bottom: 20px;
+      }
+
+      section img {
+          margin: 20px 0;
+      }
+
+      a {
+          background-color: rgb(95, 176, 192);
+          color: white;
+          padding: 10px 20px;
+          text-decoration: none;
+      }
+
+      a:hover {
+          background-color: rgb(70, 150, 170);
+      }
+  }
+
+  li {
+      background-color: rgb(189, 136, 174);
+      list-style-position: inside;
+  }
+
+  .itinerario li {
+      background-color: aquamarine;
+  }
+
+  /* ESTILOS PLAYLIST */
+  .contenedor {
+      background-color: beige;
+  }
+
+  .aside {
+      background-color: bisque;
+      display: inline-block;
+      width: 25%;
+      vertical-align: top;
+      height: 88vh;
+  }
+
+  .main {
+      background-color: aquamarine;
+      display: inline-block;
+      width: 72%;
+      vertical-align: top;
+  }
+
+  .footer { 
+    background-color: blue;
+    text-align: center;
+  }
